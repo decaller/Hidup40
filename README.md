@@ -70,18 +70,18 @@ Pemain memilih Persona (Nama Islami & Gender) dengan 6 kategori bakat kosong. Pe
 
 ## 🔄 Alur Putaran Permainan (Game Loop)
 
-Setiap fase dimainkan dengan menyelesaikan **3 hingga 5 Kartu Kejadian (Event)** melalui langkah-langkah berikut:
+Setiap fase dimainkan dengan menyelesaikan **3 hingga 5 Kartu Situasi (Situation)** melalui langkah-langkah berikut:
 
 ```mermaid
 sequenceDiagram
     autonumber
-    participant D as Deck Kejadian
+    participant D as Deck Situasi
     participant P as Pemain / Tim
     participant A as Deck Aktivitas Bakat
     participant G as Game Master / Juri (Voting)
 
-    D->>P: Buka Kartu Kejadian (Berisi Kebutuhan Aktivitas Bakat)
-    Note over P: Contoh Kejadian butuh:<br/>3 Melayani (Ego Rendah) & 2 Bekerja Sama (Ego Sedang)
+    D->>P: Buka Kartu Situasi (Berisi Kebutuhan Aktivitas Bakat)
+    Note over P: Contoh Situasi butuh:<br/>3 Melayani (Ego Rendah) & 2 Bekerja Sama (Ego Sedang)
     P->>A: Ambil Kartu Aktivitas (Jumlah Kartu = Token Karakter Bakat x 2)
     Note over P: Terbagi menjadi Kartu Kata Kerja & Kartu Komplementer (Objek/Sifat)
     P->>P: Susun kartu menjadi Alur Cerita logis & kreatif
@@ -97,7 +97,7 @@ sequenceDiagram
 
 ### 🎲 Mekanisme Takdir (Fate Cards)
 *   **Fase Tumbuh (Sebelum Checkpoint 1)**: Di akhir setiap fase, persona wajib mengambil **1 Kartu Takdir Baik** dan **1 Kartu Takdir Buruk** untuk diaplikasikan ke stat persona secara permanen.
-*   **Fase Dewasa (Setelah Checkpoint 1)**: Tidak ada bonus token karakter otomatis. Namun, setiap berhasil menyelesaikan kejadian dengan sempurna, persona mendapat **1 Set Kartu Takdir (Baik & Buruk)** tambahan.
+*   **Fase Dewasa (Setelah Checkpoint 1)**: Tidak ada bonus token karakter otomatis. Namun, setiap berhasil menyelesaikan situasi dengan sempurna, persona mendapat **1 Set Kartu Takdir (Baik & Buruk)** tambahan.
 
 ---
 
@@ -116,7 +116,7 @@ Setelah menganalisis konsep awal game **Hidup40**, berikut adalah beberapa area 
 
 ### 1. Klarifikasi Mekanisme Fitrah vs. Karakter
 *   **Perjelasan**: **Token Fitrah** bertindak sebagai **"Kapasitas Maksimal (Max Cap)"** dari bakat tersebut, sedangkan **Token Karakter** bertindak sebagai **"Level Aktual"** yang bisa dikembangkan pemain melalui konversi kartu aktivitas.
-    > 💡 **Ilustrasi**: Jika Fitrah Bekerja Keras adalah 3, maka Karakter Bekerja Keras maksimal hanya bisa diisi sampai 3. Pemain tidak bisa menaikkan Karakter melampaui batas Fitrahnya kecuali ada kejadian khusus atau efek kartu Takdir Baik yang meningkatkan kapasitas Fitrah itu sendiri.
+    > 💡 **Ilustrasi**: Jika Fitrah Bekerja Keras adalah 3, maka Karakter Bekerja Keras maksimal hanya bisa diisi sampai 3. Pemain tidak bisa menaikkan Karakter melampaui batas Fitrahnya kecuali ada situasi khusus atau efek kartu Takdir Baik yang meningkatkan kapasitas Fitrah itu sendiri.
 
 ### 2. Mekanisme Evaluasi Cerita & Sistem Sintaksis Bakat (Talent Syntax Engine)
 *   **Penyederhanaan & Solusi**: Agar tidak terlalu rumit bagi pemain dalam merangkai alur cerita dan meminimalkan perdebatan subjektif, kartu aktivitas dibagi menjadi **2 Jenis Utama** dengan aturan penyusunan kalimat yang terstruktur (*Syntax Rules*):
@@ -140,7 +140,7 @@ Setelah menganalisis konsep awal game **Hidup40**, berikut adalah beberapa area 
     #### ⚡ Sistem Pengali Skor (Word Multipliers):
     Untuk menambah keseruan taktis, setiap aktivitas memiliki pengali multiplier khusus untuk kombinasi kata tertentu:
     *   **Multiplier Sinergi Alami (x2.0)**: Menggabungkan kata kerja dan kata sifat yang sangat selaras, misalnya kata kerja ego rendah *"melayani"* + kata sifat *"ikhlas"* memberikan pengali **x2** pada kepingan token bakat terkait.
-    *   **Multiplier Relevansi Kejadian (x1.5)**: Jika kartu kejadian bertema *"Krisis Kelaparan"* dan pemain sukses menggunakan kartu objek *"makanan"* atau *"sedekah"*, mereka mendapat bonus pengali **x1.5** karena kesesuaian cerita dengan konteks ujian.
+    *   **Multiplier Relevansi Situasi (x1.5)**: Jika kartu situasi bertema *"Krisis Kelaparan"* dan pemain sukses menggunakan kartu objek *"makanan"* atau *"sedekah"*, mereka mendapat bonus pengali **x1.5** karena kesesuaian cerita dengan konteks ujian.
 
 ### 3. Penyeimbangan Mekanisme Kartu Takdir (Fate Cards Balance)
 Setiap persona **selalu menarik kedua jenis kartu takdir (1 Baik & 1 Buruk)** di akhir fase. Namun, **skala dampak** disesuaikan dengan pencapaian:
@@ -153,7 +153,7 @@ Menggunakan inovasi komponen fisik berupa **Token Kepingan Seperempat Lingkaran 
 *   Pemain mengumpulkan **4 kepingan seperempat lingkaran** yang akan membentuk **1 Lingkaran Utuh (1 Token Karakter Penuh)**. Ini sangat taktil, intuitif, dan menghilangkan kebutuhan perhitungan desimal.
 
 ### 5. Sinergi Kebutuhan Kartu & Skala Kesulitan
-*   **Deck Terpisah Tiap Fase**: Setiap fase memiliki **Deck Kejadian** dan **Deck Aktivitas** mandiri.
+*   **Deck Terpisah Tiap Fase**: Setiap fase memiliki **Deck Situasi** dan **Deck Aktivitas** mandiri.
 *   **Eskalasi Jumlah Kartu**: Fase Awal hanya membutuhkan **1-2 kartu aktivitas**, sementara Fase Dewasa membutuhkan akumulasi **4-5 kartu aktivitas** dengan sinergi lintas bakat yang kompleks.
 
 ---
@@ -209,7 +209,7 @@ const Hidup40Game = {
       // Jika disetujui: tambah successTokens, tambah kepingan pada bakat terkait (1 kartu = +1 kepingan)
       // Jika kepingan mencapai 4, naikkan karakter +1 (maksimal dibatasi oleh fitrah)
       // Jika ditolak: tambah effortTokens, tetap dapat kepingan (+1 kepingan per kartu yang digunakan)
-      // Cek apakah target kejadian fase ini sudah terpenuhi untuk lanjut fase berikutnya
+      // Cek apakah target situasi fase ini sudah terpenuhi untuk lanjut fase berikutnya
     }
   },
   
@@ -262,7 +262,7 @@ Dek kartu yang berfokus pada ketajaman kognitif, kebijaksanaan, pemecahan masala
 | :--- | :--- | :--- | :--- |
 | **Dzakaa’** (الذَّكَاء) | 💎 **Komplementer (Sifat)** | Memiliki kecepatan & ketajaman berpikir dalam memahami, menghafal, dan menganalisa. | Dipasangkan setelah Kata Kerja (misal: *Menganalisis secara Dzakaa'*) ➡️ **Multiplier x1.5** |
 | **Firaasah** (الفِرَاسَة) | 🎬 **Kata Kerja (Transitif)** | Menyimpulkan perkara batiniyah dengan memperhatikan tanda lahiriyah yang terlihat/terasa. | Membaca situasi tersirat ➡️ **Multiplier x1.5** |
-| **Hikmah** (الحِكْمَة) | 💎 **Komplementer (Sifat)** | Memiliki keilmuan mendalam hingga dapat menempatkan sesuatu pada porsi sebenarnya. | Digunakan untuk menyelesaikan kejadian bermasalah kompleks ➡️ **Multiplier x2.0** |
+| **Hikmah** (الحِكْمَة) | 💎 **Komplementer (Sifat)** | Memiliki keilmuan mendalam hingga dapat menempatkan sesuatu pada porsi sebenarnya. | Digunakan untuk menyelesaikan situasi bermasalah kompleks ➡️ **Multiplier x2.0** |
 | **Husnuzhan** (حُسْنُ الظَّن) | 🏁 **Kata Kerja (Intransitif)** | Cenderung menduga yang baik daripada yang buruk walau fakta sebaliknya. | Menghindari konflik batin / efek takdir buruk ➡️ **Multiplier x1.5** |
 | **Nubl** (النُّبْل) | 🎬 **Kata Kerja (Transitif)** | Cepat mengerti tentang situasi & banyak akal dalam mencari jalan pemecahannya. | Sangat baik untuk menyelesaikan krisis darurat ➡️ **Multiplier x2.0** |
 
@@ -299,7 +299,7 @@ Dek kartu yang berfokus pada amanah, dedikasi, kerendahan hati, dan pengorbanan 
 | :--- | :--- | :--- | :--- |
 | **Amaanah** (الاَمَانَة) | 💎 **Komplementer (Sifat)** | Senang diberi tanggung jawab & menunaikan akad/janji yang disepakati dengan baik. | Meningkatkan kepercayaan kelompok ➡️ **Multiplier x2.0** |
 | **Anaah** (الاَنَاة) | 🏁 **Kata Kerja (Intransitif)** | Tenang dan mencari kejelasan (tabayyun) terlebih dahulu sebelum bertindak. | Menghindari kegagalan karena tergesa-gesa ➡️ **Multiplier x1.5** |
-| **Hilm** (الحِلْم) | 🏁 **Kata Kerja (Intransitif)** | Mampu menahan diri untuk tidak memarahi atau membalas walaupun sebenarnya mampu. | Meredam kejadian konflik ➡️ **Multiplier x2.0** |
+| **Hilm** (الحِلْم) | 🏁 **Kata Kerja (Intransitif)** | Mampu menahan diri untuk tidak memarahi atau membalas walaupun sebenarnya mampu. | Meredam situasi konflik ➡️ **Multiplier x2.0** |
 | **Itsaar** (الاِيْثَار) | 🎬 **Kata Kerja (Transitif)** | Mendahulukan kepentingan orang lain daripada dirinya sendiri dan rela berkorban. | Butuh Objek (misal: *Berbagi harta demi Itsaar*) ➡️ **Multiplier x2.5** |
 | **Kitmaanus sirr** (كِتْمَانُ السِّرِّ) | 🎬 **Kata Kerja (Transitif)** | Mampu menutupi kabar (bukan aib) demi mencegah timbulnya keburukan. | Menyimpan strategi rahasia tim ➡️ **Multiplier x1.5** |
 | **Mahabbah** (المَحَبَّة) | 🎬 **Kata Kerja (Transitif)** | Memiliki kecintaan yang mendalam dan khusus terhadap sesuatu untuk mempererat hubungan. | Butuh Objek (misal: *Mahabbah kepada sesama muslim*) ➡️ **Multiplier x2.0** |
