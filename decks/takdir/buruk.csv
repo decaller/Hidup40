@@ -1,0 +1,31 @@
+Nama,Deskripsi,Level,Efek
+Gosip Tetangga,Tetangga menyebarkan isu miring tentang perilaku Fulan di lingkungan rumah,1,-1 Kepingan Mempengaruhi
+Barang Hilang,Peralatan penunjang kerja utama Fulan hilang atau rusak tidak sengaja,1,-1 Kepingan Bekerja Keras
+Salah Paham Sahabat,Sahabat dekat salah paham atas ucapan jujur Fulan di grup pesan singkat,1,-1 Kepingan Bekerjasama
+Kemalasan Melanda,Rasa malas luar biasa melanda tubuh hingga menunda tugas-tugas penting,1,-1 Kepingan Bekerja Keras
+Lupa Waktu Ibadah,Terlalu asyik beraktivitas hingga hampir melewatkan waktu shalat fardhu,1,-1 Kepingan Berperasaan
+Kehilangan Kunci Rumah,Kunci gerbang dan rumah hilang tidak sengaja membuat Fulan terlambat menghadiri kajian rutin,1,-1 Kepingan Bekerja Keras
+Perselisihan Kecil Jalanan,Terjadi gesekan kecil saat berkendara di jalan raya memicu adu mulut singkat,1,-1 Kepingan Bekerjasama
+Jam Tidur Berantakan,Begadang sia-sia membuat badan terasa lemas dan sulit berkonsentrasi di pagi hari,1,-1 Kepingan Bekerja Keras
+Kritik Pedas Atasan,Atasan memberikan teguran keras atas kesalahan kecil dalam penulisan laporan rutin,1,-1 Kepingan Mempengaruhi
+Air Bersih Mati,Saluran air rumah mati total selama seharian mengganggu kelancaran wudu dan MCK,1,-1 Kepingan Melayani
+Makanan Basi,Bekal makanan siang yang sudah dipersiapkan basi karena lupa dimasukkan ke kulkas,1,-1 Kepingan Melayani
+Sakit Demam,Demam tinggi menyerang di tengah pekan ujian sekolah/kuliah,2,-2 Kepingan Bekerja Keras
+Terjebak Syubhat,Tidak sengaja membeli produk yang status halal-haramnya masih diragukan,2,-1 Karakter Berperasaan (jika 0 maka mengurangi kepingan)
+Ejekan Sosial,Rekan sebaya mengejek kegagalan Fulan di hadapan khalayak umum,2,-1 Karakter Mempengaruhi (jika 0 maka mengurangi kepingan)
+Defisit Finansial,Tanggungan mendadak yang menguras seluruh tabungan darurat keluarga,2,-2 Kepingan Bekerja Keras
+Provokasi Hasutan,Hasutan dari orang luar memicu pertengkaran kecil dalam kepengurusan masjid,2,-2 Kepingan Bekerjasama
+Cedera Ringan Terkilir,Kaki terkilir saat berolahraga sore membuat Fulan kesulitan berjalan selama sepekan,2,-2 Kepingan Bekerja Keras
+Hilang Konsentrasi Hafalan,Fulan mengalami kesulitan besar menghafalkan surah baru karena pikiran terdistraksi masalah,2,-1 Karakter Berpikir
+Tagihan Listrik Bengkak,Tagihan listrik bulanan melonjak tajam akibat kelalaian pemakaian perangkat elektronik,2,-2 Kepingan Bekerja Keras
+Teman Kerja Pasif,Anggota tim kerja kelompok bersikap pasif dan acuh tak acuh saat tenggat waktu mendekat,2,-1 Karakter Bekerjasama
+Salah Paham Mertua,Mertua salah mengartikan ucapan Fulan memicu ketegangan kecil di dalam keluarga besar,2,-1 Karakter Berperasaan
+Kehilangan Dompet,Dompet berisi surat-surat berharga dan sejumlah uang tunai terjatuh di angkutan umum,2,-2 Kepingan Bekerja Keras
+Fitnah Keji,Fulan dituduh melakukan kecurangan dalam pembagian dana bantuan sosial warga,3,-1 Karakter Mempengaruhi dan -1 Karakter Bekerjasama
+Kehilangan Pasangan,Orang tersayang wafat meninggalkan duka mendalam yang melemahkan mental,3,-1 Karakter Berperasaan dan -1 Karakter Melayani
+Kebangkrutan Bisnis,Bisnis mandiri yang dirintis bertahun-tahun gulung tikar menyisakan utang vendor,3,-2 Karakter Bekerja Keras
+Anak Melenceng Akidah,Anak kandung kedapatan melanggar batas syariat secara terang-terangan dan berani membangkang,3,-2 Karakter Berperasaan
+Penipuan Investasi,Uang modal usaha dibawa lari oleh rekan kongsi yang selama ini dipercaya,3,-2 Karakter Bekerja Keras dan -1 Karakter Berpikir
+Wabah Penyakit Keluarga,Wabah penyakit menyerang seluruh anggota keluarga sekaligus secara bergiliran,3,-1 Karakter Bekerja Keras dan -1 Karakter Melayani
+Kebakaran Toko Usaha,Kebakaran kecil melanda gudang penyimpanan barang dagangan merusak separuh aset modal,3,-2 Karakter Bekerja Keras
+Perceraian Sahabat Dekat,Sahabat karib Fulan bercerai memicu trauma psikologis dan duka mendalam pada lingkungan sosial,3,-2 Karakter Berperasaan
