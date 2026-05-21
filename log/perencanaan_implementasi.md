@@ -213,6 +213,9 @@ Aplikasi web **Hidup40** harus memberikan kesan premium, khusyuk, dan taktil saa
 ### Pengujian Manual (Manual Playtesting)
 *   **Playtest Solo**: Menguji alur permainan menggunakan 3 persona dari fase Thufulah hingga Syaikh untuk melihat apakah tingkat kesulitan kartu situasi (kesulitan 15 token pada fase Syaikh) dapat dipecahkan secara matematis menggunakan strategi sinergi antar-persona.
 *   **Playtest Multiplayer**: Menggunakan 1 perangkat bergantian (Pass & Play) dengan kawan untuk menilai kenyamanan UI voting juri dalam menyetujui alur cerita pemain.
+*   **Mobile Responsiveness & Touch Interactions**:
+    *   **Adaptasi Responsif Grid**: Melakukan audit visual layout menggunakan Chrome DevTools Device Mode (menguji viewport iPhone SE, iPhone 12 Pro, iPad Air, dan Pixel 7) untuk memastikan grid meja permainan, panel mini pemain lain, dan dashboard aktivitas pemain ter-skala secara proporsional serta tidak memicu *overflow-x* horizontal yang rusak.
+    *   **Fungsi Ketukan & Gestur Sentuh (Tap/Click & Drag on Mobile)**: Memastikan event gestur sentuh berjalan lancar di mana ketukan tunggal (*single tap*) pada kartu mobile memicu fungsi zoom modal dengan andal (karena layar sentuh tidak memiliki state *hover* alami), serta memastikan modul drag-and-drop mendukung interaksi *touch drag* Framer Motion untuk penataan kartu aktivitas ke slot cerita.
 
 ---
 
