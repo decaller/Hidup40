@@ -1,0 +1,70 @@
+Nama	Arab	Jalur Sifat	Kutub	Definisi Singkat	Kelompok
+Introvert	-	Umum	Introvert	tidak senang bertemu orang	Group 2
+Extrovert	-	Umum	Extrovert	senang bertemu orang	Group 2
+Karsa	الهَوَى	Karsa	-	bersemangat	Group 3
+Cipta	العَقْل	Cipta	-	berpikir	Group 3
+Rasa	القَلْب	Rasa	-	berperasaan	Group 3
+Bekerja keras	الحَمَاسَة	Karsa	Introvert	-	Group 6
+Berpikir	التَّفْكِيْر	Cipta	Introvert	-	Group 6
+Berperasaan	الشُعُوْر	Rasa	Introvert	-	Group 6
+Mempengaruhi	التَّأْثِيْر	Karsa	Extrovert	-	Group 6
+Bekerjasama	التَّعَامُل	Cipta	Extrovert	-	Group 6
+Melayani	الخِدْمَة	Rasa	Extrovert	-	Group 6
+Berambisi	-	Karsa	Introvert	bekerja keras karena ambisi	Group 18
+Berwibawa	-	Karsa	Introvert	bekerja keras karena wibawa	Group 18
+Giat bekerja	-	Karsa	Introvert	bekerja keras karena giat bekerja	Group 18
+Suka berpikir imajinatif	-	Cipta	Introvert	berpikir imajinatif	Group 18
+Suka berpikir positif	-	Cipta	Introvert	berpikir positif	Group 18
+Suka berpikir analitis	-	Cipta	Introvert	berpikir analitis	Group 18
+Suka apa adanya	-	Rasa	Introvert	apa adanya	Group 18
+Pendiam	-	Rasa	Introvert	berdiam diri	Group 18
+Suka merendah	-	Rasa	Introvert	merendah	Group 18
+Suka menguasai	-	Karsa	Extrovert	mempengaruhi dengan cara menguasai	Group 18
+Suka memotivasi	-	Karsa	Extrovert	mempengaruhi dengan cara memotivasi	Group 18
+Suka menolong	-	Karsa	Extrovert	mempengaruhi dengan cara menolong	Group 18
+Suka menggunakan hubungan yang ada	-	Cipta	Extrovert	memanfaatkan hubungan	Group 18
+Suka membuat hubungan baru	-	Cipta	Extrovert	memulai hubungan baru	Group 18
+Suka mengeratkan hubungan yang sudah ada	-	Cipta	Extrovert	menguatkan hubungan yang ada	Group 18
+Suka melayani dengan cara memberi	-	Rasa	Extrovert	melayani dengan cara memberi	Group 18
+Suka melayani dengan cara menjaga	-	Rasa	Extrovert	melayani dengan cara menjaga	Group 18
+Suka melayani dengan cara mengalah	-	Rasa	Extrovert	melayani dengan cara mengalah	Group 18
+‘adaalah	العَدَالَة	Cipta	Extrovert	bersikap tengah-tengah, tepat dalam menempatkan sesuatu pada tempatnya tanpa berlebihan dan tidak kurang	Group 40
+Amaanah	الاَمَانَة	Rasa	Extrovert	senang jika diberi tanggung jawab serta menunaikan akad atau janji yang disepakati dengan sebaik-baiknya	Group 40
+Anaah	الاَنَاة	Rasa	Extrovert	tenang, dan mencari kejelasan terlebih dahulu sebelum melakukan tindakan	Group 40
+‘aziimah	العَزِيمَة	Karsa	Introvert	memiliki tekad kuat untuk segera memulai suatu tindakan atau amalan	Group 40
+Basyaasyah	البَشَاشَة	Cipta	Extrovert	berseri-seri wajahnya, murah senyum, berkata lembut, dan memberikan penyambutan yang baik karena rasa gembira ketika bertemu orang lain	Group 40
+Dzakaa’	الذَّكَاء	Cipta	Introvert	memiliki kecepatan dan ketajaman berpikir dalam memahami, menghafal, menganalisa, dan menyimpulkan sesuatu yang dihadapkan kepadanya	Group 40
+Fashaahah	الفَصَاحَة	Karsa	Extrovert	memiliki kemampuan untuk menyampaikan sesuatu dengan ungkapan sederhana, meskipun sebenarnya rumit, sehingga mudah untuk dipahami	Group 40
+Firaasah	الفِرَاسَة	Cipta	Introvert	memiliki ketajaman ilmu yang mampu menyimpulkan perkara batiniyah dengan memperhatikan tanda-tanda lahiriyah yang dapat dilihat, didengar, atau dirasakan	Group 40
+Ghairah	الغَيْرَة	Karsa	Extrovert	memiliki rasa tidak senang jika syariat, aturan, hak, atau ketentuan lain yang telah ditetapkan dilanggar oleh orang lain	Group 40
+Hayaa’	الحَيَاء	Rasa	Introvert	merasa betapa besar pemberian/hak yang diterimanya, namun merasa dirinya masih memiliki banyak keterbatasan dan kekurangan, sehingga merasa tidak pantas untuk mendapatkannya	Group 40
+Hikmah	الحِكْمَة	Cipta	Introvert	memiliki keilmuan yang mendalam tentang suatu pengetahuan hingga dapat menempatkan sesuatu pada kondisi yang sebenarnya	Group 40
+Hilm	الحِلْم	Rasa	Extrovert	memiliki kemampuan menahan diri untuk tidak memarahi, membalas, atau memberikan hukuman walaupun mampu melakukannya	Group 40
+Himmah	الهِمَّة	Karsa	Introvert	memiliki rasa ingin tahu dan gairah yang sangat tinggi untuk mengetahui dan meraih cita-cita yang tertinggi	Group 40
+Husnuzhan	حُسْنُ الظَّن	Cipta	Introvert	memiliki kecenderungan menduga yang baik dari pada yang buruk walaupun fakta yang dilihatnya mendukung kepada dugaan yang buruk	Group 40
+‘iffah	العِفَّة	Rasa	Introvert	mampu menahan diri terhadap dorongan hawa nafsu dalam dirinya sehingga tidak melakukan hal yang dilarang, baik dalam harta, ucapan, atau perbuatan	Group 40
+Ihsaan	الاِحْسَان	Karsa	Introvert	mampu berbuat yang terbaik dalam amalan ibadah maupun dalam memberikan manfaat terhadap diri, orang lain, atau lainnya	Group 40
+Itsaar	الاِيْثَار	Rasa	Extrovert	memiliki kecenderungan untuk lebih mendahulukan orang lain dari pada dirinya sendiri dan rela berkorban dalam memberikan manfaat atau dalam menghindari sesuatu, walaupun dirinya lebih membutuhkannya	Group 40
+‘izzah	العِزَّة	Karsa	Introvert	mampu bersikap kuat, tegas, dan tangguh dalam mempertahankan kemuliaan atau harga dirinya, sehingga tidak direndahkan dan dapat mengalahkan pihak lain	Group 40
+Juud	الجُوْد	Karsa	Extrovert	senang memberikan sesuatu tanpa diminta dan tidak mengharap ucapan terima kasih atau bentuk balasan lainnya	Group 40
+Kitmaanus sirr	كِتْمَانُ السِّرِّ	Rasa	Extrovert	mampu menutupi suatu kabar (bukan aib) agar tidak tersebar untuk mencegah timbulnya keburukan jika tersebar	Group 40
+Mahabbah	المَحَبَّة	Rasa	Extrovert	memiliki kecintaan yang mendalam dan khusus terhadap sesuatu untuk memperkuat dan meperdalam hubungan	Group 40
+Munaafasah	المُنَافَسَة	Karsa	Extrovert	senang bersaing dengan usaha semaksimal mungkin agar dirinya menjadi yang paling unggul dari yang lainnya	Group 40
+Muzaah	المُزَاح	Cipta	Extrovert	senang bercanda tapi tidak menyinggung orang lain, santai dalam bergaul	Group 40
+Nashiihah	النَّصِيْحَة	Karsa	Extrovert	senang memberikan nasehat, saran, dorongan kepada orang lain agar menjadi lebih baik	Group 40
+Nasyaath	النَّشَاط	Karsa	Introvert	memiliki semangat dan bekerja keras untuk menyelesaikan apa yang sedang dilakukan	Group 40
+Nubl	النُّبْل	Cipta	Introvert	cepat mengerti (tentang situasi dan sebagainya) dan pandai mencari pemecahannya,  panjang atau banyak akalnya	Group 40
+Nushrah	النُّصْرَة	Karsa	Extrovert	senang membantu orang lain yang mengalami kesusahan (atau terzhalimi) hingga terlepas dari kesusahan tersebut	Group 40
+Qanaa'ah	القَنَاعَة	Rasa	Introvert	rela menerima apapun yang diberikan kepadanya dan merasa cukup terhadap apa yang telah diterimanya	Group 40
+Rahmah	الرَّحْمَة	Cipta	Extrovert	berbelas kasihan dan bersimpati karena ingin memberikan yang terbaik bagi yang dibelas kasihi	Group 40
+Rifq	الرِّفْق	Cipta	Extrovert	mampu mengambil sisi termudah dalam semua urusan, sehingga lemah-lembut dalam perkataan dan perbuatan	Group 40
+Satr	السَّتْر	Rasa	Extrovert	mampu menutupi dan tidak menampakkan atau menceritakan aib diri sendiri atau orang lain	Group 40
+Shabr	الصَّبْر	Rasa	Introvert	mampu menahan diri untuk tidak bereaksi (menolak/membalas) terhadap apa yang diterimanya, baik berupa tekanan dari luar, kesulitan hidup, maupun berupa hambatan dalam meraih apa yang diharapkan	Group 40
+Shamt	الصَّمْت	Rasa	Introvert	memiliki sikap banyak diam dan jika berbicara seperlunya atau yang bermanfaat saja	Group 40
+Shidq	الصِّدْق	Rasa	Introvert	memiliki sikap mudah menerima kebenaran serta berkata dan berbuat  sesuai dengan apa yang sebenarnya	Group 40
+Syajaa’ah	الشَّجَاعَة	Karsa	Extrovert	teguh dan berani dalam menghadapi orang untuk mengendalikannya, mengaturnya, dan menguasainya	Group 40
+Ta'aawun	التَّعَاوُن	Cipta	Extrovert	senang bekerjasama dengan orang lain untuk mencapai tujuan bersama	Group 40
+Tawaadhu'	التَّوَاضُع	Rasa	Extrovert	memiliki rasa tidak suka menampakkan atau ditampakkan kelebihannya meskipun memiliki kemampuan dan kelebihan	Group 40
+Ulfah	الاُلْفَة	Cipta	Extrovert	senang bersatu dan berkumpul  karena adanya kesamaan	Group 40
+Wafaa'	الوَفَاء	Cipta	Extrovert	teguh memegang janji yang telah disepakati, walaupun kondisinya sebagai pihak yang dicurangi	Group 40
+Waqaar	الوَقَار	Karsa	Introvert	memiliki sikap tenang tapi kelihatan tangguh, tidak banyak bicara, tidak tergesa tapi mendahului dalam melakukan semua urusan	Group 40
