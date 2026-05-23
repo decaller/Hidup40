@@ -165,3 +165,117 @@ a.active {
     @apply font-sans;
   }
 }
+
+/* ==========================================
+   Hidup40 Printable PDF Version Styling
+   ========================================== */
+
+/* Zero-Margin Grid Styles for Cards & Tokens (Screen & Print) */
+.zero-margin-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row on A4 page */
+  gap: 0px !important;
+  border-top: 1px solid #1e293b;
+  border-left: 1px solid #1e293b;
+  background-color: transparent;
+}
+
+.zero-margin-card {
+  aspect-ratio: 2.5 / 3.5; /* Standard playing card aspect ratio */
+  border-right: 1px solid #1e293b;
+  border-bottom: 1px solid #1e293b;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+  color: #0f172a;
+  transition: none !important;
+  transform: none !important;
+}
+
+.zero-margin-tokens-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 square tokens per row to match bakat types */
+  gap: 0px !important;
+  border-top: 1px solid #1e293b;
+  border-left: 1px solid #1e293b;
+}
+
+.zero-margin-token {
+  aspect-ratio: 1 / 1; /* Pure square layout */
+  border-right: 1px solid #1e293b;
+  border-bottom: 1px solid #1e293b;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+/* Print Specific Rules */
+@media print {
+  /* Reset body and container properties for full page height */
+  body, html, #test, #test > div {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Force background colors/borders to render on all engines */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  /* Hide print panel header, settings tabs, lobby lists and action FABs */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Exact A4 Print page boundaries and margins */
+  .print-page {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 8mm 10mm;
+    margin: 0 auto !important;
+    page-break-after: always !important;
+    page-break-inside: avoid !important;
+    box-sizing: border-box;
+    background-color: #ffffff !important;
+  }
+
+  .print-page:last-child {
+    page-break-after: avoid !important;
+  }
+
+  /* Ink Saver Borders for Clean Cut lines */
+  .ink-saver .zero-margin-card {
+    border-color: #000000 !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .ink-saver .zero-margin-token {
+    border-color: #000000 !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .ink-saver .zero-margin-cards-grid,
+  .ink-saver .zero-margin-tokens-grid {
+    border-color: #000000 !important;
+  }
+}
